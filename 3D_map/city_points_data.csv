@@ -1,0 +1,4 @@
+name,type,geometry,altitude,longitude,latitude
+Point 1,point,POINT (200.1 70.1),200,200.1,70.1
+Point 2,point,POINT (450.2 100.2),100,450.2,100.2
+Point 3,point,POINT (610.3 200.3),50,610.3,200.3
